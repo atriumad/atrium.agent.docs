@@ -1,0 +1,15 @@
+# Atrium agent docs (moved from Vercel on 27 Nov 2026), served at docs.atriumad.com.
+# docsweb: static site, reached by Caddy as docsweb:80 on deploy_default. No data to back up.
+# Never name a service app or db here: deploy_default is shared with Atrium.
+name: atriumdocs
+services:
+  docsweb:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    networks:
+      - deploy_default
+networks:
+  deploy_default:
+    external: true
