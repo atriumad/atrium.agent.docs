@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atrium Ad Creative Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE aspirational, creative-first, editorial; Atrium talking to brand-obsessed operators, never pleading
+   IDEA a creative agency's wall: positioning up top, then every ad concept pinned as a phone frame, colour-coded by angle
+   PICTURE hero mosaic: the attention game as the big tile, voice / every touchpoint / one platform beside it; then the 42-card concept wall
+   COLOUR Atrium refresh: deep teal bands, mint, warm yellow; seven angle hues so the team can spot things at a glance
+   TYPE Instrument Serif display + Inter text
+   LAYOUT teal hero mosaic; who we talk to; angles; concept wall + sticky detail; creative standards do/don't; hooks; funnel; multiplier; copy; form; rules. phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a1d);--soft:light-dark(#e4eef0,#0d2a2e);--ink:light-dark(#0b1f22,#e4eef0);--mute:light-dark(#4d6468,#93adb1);--line:light-dark(#cfdfe2,#1f4046);--teal:#042f34;--mint:#b5f2db;--yel:#ffc933;
+--ATTENTION:light-dark(#b07f00,#ffc933);--WORK:light-dark(#0f8a6a,#5fd6b0);--VOICE:light-dark(#d9532f,#ff8a70);--TOUCH:light-dark(#7c4fd1,#b996f2);--SYSTEM:light-dark(#2864c7,#7aa8f5);--NEXT:light-dark(#0b6f80,#5ec8d8);--CULTURE:light-dark(#c2417a,#f08ab6);--SUCCESS:light-dark(#3f7d1f,#9bdc6e);--CATEGORY:light-dark(#a3501a,#f0a46a);--REVENUE:light-dark(#9a2c4f,#ff8fb0);--GUESTS:light-dark(#4a5a00,#d4e36b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(42px,6.4vw,72px)}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:8px}
+h3{font-size:26px;margin-bottom:6px}
+p{margin:0 0 10px;max-width:70ch}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.soft{background:var(--soft)}
+.lead{color:var(--mute);font-size:17px}
+.hero{background:var(--teal);color:#e4eef0}
+.hero h1 i{color:var(--mint)}
+.hero .lead{color:#a9c6c9;margin-top:14px}
+.mosaic{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:auto auto;gap:10px;margin-top:30px}
+.tile{border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px;color:var(--teal)}
+.tile b{font:700 12px "Inter Tight",sans-serif;opacity:.7}
+.tile strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(26px,2.8vw,36px);line-height:1.02}
+.tile span{font-size:15px;line-height:1.45}
+.t1{grid-row:span 2;background:var(--yel);justify-content:flex-end;min-height:300px;position:relative;overflow:hidden}
+.t1 strong{font-size:clamp(40px,5vw,64px)}
+.t1 svg{position:absolute;top:18px;right:18px;width:46%;max-width:240px;height:auto}
+.t2{background:var(--mint)}.t3{background:#d9e6ff}.t4{background:#e4eef0;grid-column:2/4}
+.diff{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.diff span{border:1px solid #2b5a60;border-radius:20px;padding:7px 12px;font-size:14px;color:#d6e8ea}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:20px}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:none}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.persona{background:var(--teal);color:#e4eef0;border-radius:16px;padding:24px}
+.persona h3{color:var(--mint)}
+.persona ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.persona li{padding-left:22px;position:relative;margin:0}
+.persona li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--yel)}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.why div{border:1px solid var(--line);border-radius:12px;padding:14px}
+.why b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:22px;line-height:1.1;margin-bottom:4px}
+.why span{font-size:14px;color:var(--mute)}
+.angles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.ang{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:16px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.ang:hover,.ang:focus-visible{outline:3px solid var(--c);outline-offset:1px}
+.ang .code{font:700 12px "Inter Tight",sans-serif;color:var(--c)}
+.ang h3{font-size:25px}
+.ang .bel{font-size:15px}
+.ang .n{font-size:13px;font-weight:600;color:var(--c);margin-top:auto}
+.ang.lead1{grid-column:span 2;background:color-mix(in srgb,var(--c) 10%,var(--bg))}
+.jr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.jp{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--GUESTS);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.jp .k{font:700 12px "Inter Tight",sans-serif;color:var(--GUESTS)}
+.ladder{display:grid;gap:5px}
+.ladder div{background:color-mix(in srgb,var(--GUESTS) 22%,var(--bg));border-left:4px solid var(--GUESTS);border-radius:4px;padding:5px 8px;font-size:13px;white-space:nowrap;overflow:visible}
+.ladder b{margin-right:6px}
+.dots{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--line);display:block}
+.dots i.on{background:var(--GUESTS);transform:scale(1.5)}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:6px;border-left:3px solid var(--GUESTS);padding-left:12px}
+.tl li{margin:0;font-size:14px;position:relative}
+.tl li::before{content:"";position:absolute;left:-19px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--GUESTS)}
+.tl b{display:block}
+.ja{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:6px}
+.ja li{font-family:"Instrument Serif",serif;font-size:19px;line-height:1.2;margin:0}
+.proven{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:18px}
+.build{display:grid;gap:12px}
+.bl{display:grid;gap:4px;border:0;padding:0;margin:0}
+.bl label,.bl legend{font-size:13px;font-weight:700;color:var(--mute);padding:0}
+.dz{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.dz label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:7px 12px;font-size:14px;cursor:pointer;color:var(--ink);min-height:40px}
+.dz input{accent-color:var(--teal);width:18px;height:18px}
+.dz label:has(input:checked){background:var(--teal);color:var(--mint);border-color:var(--teal)}
+.outline{background:var(--soft);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:"Instrument Serif",serif;font-size:22px;line-height:1.2}
+.phone{justify-self:center;width:min(280px,100%);aspect-ratio:9/16;background:#0b1f22;border-radius:32px;padding:10px}
+.pscreen{height:100%;border-radius:24px;overflow:hidden;background:linear-gradient(#042f34,#0b1f22);display:flex;flex-direction:column;padding:18px 16px;gap:10px;color:#fff}
+.ptxt{font:700 clamp(15px,1.9vw,19px)/1.25 Inter,sans-serif}
+.ptxt span{display:block;color:var(--yel)}
+.pimg{flex:1;border-radius:14px;background:radial-gradient(circle at 50% 60%,#ffc933 0 18%,#d9532f 19% 30%,#5b3a29 31% 46%,#1a2b2e 47%)}
+.pend{font:700 12px "Inter Tight",sans-serif;letter-spacing:.2em;color:var(--mint);text-align:center}
+.streams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.stream{border-radius:14px;padding:16px;background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--REVENUE);display:flex;flex-direction:column;gap:4px}
+.stream b{font-family:"Instrument Serif",serif;font-weight:400;font-size:24px;line-height:1.1}
+.stream span{font-size:14px}
+.stream em{font-style:normal;font-size:13px;color:var(--REVENUE);font-weight:600;margin-top:auto;padding-top:6px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:18px}
+.cat{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg);display:flex;flex-direction:column;gap:8px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.cat:hover,.cat:focus-visible{outline:3px solid var(--CATEGORY);outline-offset:1px}
+.cat h3{font-size:26px}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.frames div{aspect-ratio:9/14;border-radius:8px;display:flex;align-items:flex-end;padding:6px;font:600 11px Inter,sans-serif;line-height:1.2}
+.cat .ln{font-size:15px}
+.cat .n{font-size:13px;font-weight:600;color:var(--CATEGORY)}
+.hd{margin:0;font-size:15px;opacity:.85}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.fl{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,28px)}
+.fhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline}
+.fhead h3{font-size:clamp(30px,4vw,44px)}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.idea{font-family:"Instrument Serif",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:10px 0 18px;max-width:60ch}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.fr{scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.fr .shot{aspect-ratio:9/16;border-radius:12px;background:var(--teal);color:#fff;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:10px}
+.fr .shot::before{content:"";position:absolute;inset:0;background:var(--g);opacity:.95}
+.fr .shot b{position:relative;font:800 clamp(14px,1.5vw,17px)/1.1 "Inter Tight",sans-serif;text-transform:none}
+.fr .shot .t{position:absolute;top:8px;left:10px;font:600 11px Inter,sans-serif;opacity:.85;z-index:1}
+.fr p{font-size:13px;margin:0;line-height:1.35}
+.fr small{font-size:12px;color:var(--mute)}
+.why2{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.why2 div{background:var(--soft);border-radius:10px;padding:12px;font-size:14px}
+.why2 b{display:block;font-size:12px;color:var(--mute);margin-bottom:2px}
+@media(max-width:720px){.why2{grid-template-columns:minmax(0,1fr)}}
+.plat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.half{background:var(--teal);color:#e4eef0;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.half.rem{background:var(--mint);color:var(--teal)}
+.hh span{font:700 12px "Inter Tight",sans-serif;opacity:.7;display:block}
+.hh strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1.05}
+.lines{display:grid;gap:8px}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;text-align:left;font:inherit;color:inherit;background:color-mix(in srgb,currentColor 8%,transparent);border:1px solid color-mix(in srgb,currentColor 20%,transparent);border-radius:12px;padding:12px 14px;cursor:pointer}
+.pl:hover,.pl:focus-visible{outline:3px solid var(--yel);outline-offset:1px}
+.pl b{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(20px,2.2vw,26px);line-height:1.1}
+.pl b em{font-style:italic;color:var(--yel)}
+.half.rem .pl b em{color:#0b6f80}
+.pl span{grid-column:1;font-size:14px;opacity:.85}
+.pl small{grid-row:1/3;grid-column:2;font-size:12px;font-weight:700;white-space:nowrap;opacity:.8}
+.endcard{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:center;margin-top:16px}
+.ec{background:#0b1f22;color:#e4eef0;border-radius:16px;aspect-ratio:9/10;letter-spacing:.02em;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;gap:4px}
+.ec small{font-size:11px;color:#93adb1}
+.ec b{font-family:"Instrument Serif",serif;font-weight:400;font-size:52px;line-height:1}
+.ec i{font-family:"Instrument Serif",serif;font-size:24px;color:var(--mint)}
+@media(max-width:800px){.plat,.endcard{grid-template-columns:minmax(0,1fr)}.ec{aspect-ratio:auto;min-height:200px}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.three div{border-radius:16px;padding:20px;color:#042f34;display:flex;flex-direction:column;gap:6px}
+.three b{font:700 12px "Inter Tight",sans-serif;opacity:.7}
+.three strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.05}
+.three span{font-size:15px}
+.doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px}
+.door{background:var(--teal);color:#e4eef0;border-radius:90px 90px 12px 12px;padding:34px 16px 18px;display:flex;flex-direction:column;gap:8px;min-height:360px}
+.door b{font:700 12px "Inter Tight",sans-serif;color:var(--yel)}
+.door strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:26px;line-height:1.05;color:var(--mint)}
+.door q{font-family:"Instrument Serif",serif;font-size:18px;line-height:1.2;quotes:"“" "”"}
+.door span{font-size:14px;color:#cfe0e2}
+.door em{font-style:normal;font-size:13px;color:var(--yel);margin-top:auto}
+.series{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.ser{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ser b{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;font-size:28px;line-height:1.05}
+.ser span{font-size:14px}
+.ser em{font-style:normal;font-size:13px;color:var(--mute);margin-top:auto;padding-top:6px}
+.find{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:10px}
+.find div{background:var(--soft);border-radius:12px;padding:14px;font-size:14px}
+.find b{display:block;font-size:16px;margin-bottom:4px}
+@media(max-width:1000px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.door{min-height:0;border-radius:60px 60px 12px 12px}.series,.find{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.doors,.series,.find{grid-template-columns:minmax(0,1fr)}}
+.filters{display:grid;gap:8px;margin:14px 0}
+.frow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.frow>b{font-size:13px;color:var(--mute);width:5.5em;flex:none}
+.chip{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:8px 13px;min-height:40px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.btn:focus-visible,.cc:focus-visible,.mini:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block;background:var(--c)}
+.wall{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:24px;align-items:start}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.cc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;text-align:left;font:inherit;color:inherit;cursor:pointer;align-items:start}
+.cc.on{outline:3px solid var(--c);outline-offset:1px}
+.cc svg{width:52px;height:92px;display:block}
+.cc .t{font-size:12px;font-weight:700;color:var(--c)}
+.cc .h{font-size:14px;font-weight:600;line-height:1.3;margin:3px 0 6px;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tg{font-size:11px;font-weight:600;padding:2px 7px;border-radius:10px;background:var(--soft);color:var(--mute);white-space:nowrap}
+.tg.Cold{background:#dff0ff;color:#1d4f8a}.tg.Warm{background:#fff1c4;color:#7a5600}.tg.Hot{background:#ffe0d8;color:#a5341d}
+.detail{position:sticky;top:72px;background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:20px}
+.dtop{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start}
+.dtop svg{width:96px;height:170px}
+.detail h3{font-size:28px;margin:4px 0 8px}
+.hook{font-size:19px;font-family:"Instrument Serif",serif;border-left:4px solid var(--c);padding:4px 0 4px 12px;margin:12px 0;line-height:1.25}
+ol,ul{margin:0 0 10px;padding-left:20px}
+li{margin-bottom:5px}
+.note{font-size:13px;color:var(--mute)}
+.count{font-size:14px;color:var(--mute);margin:0 0 10px}
+.btn{font:600 13px Inter,sans-serif;background:var(--teal);color:var(--mint);border:0;border-radius:8px;padding:10px 14px;min-height:40px;cursor:pointer}
+.dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.dd>div{border-radius:16px;padding:22px}
+.do{background:var(--mint);color:var(--teal)}.dont{background:#2a1512;color:#ffd9d0}
+.dd h3{font-size:30px}
+.dd ul{list-style:none;padding:0;margin:8px 0 0}
+.dd li{padding:8px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);margin:0}
+.dd li:last-child{border:0}
+.hooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.hb{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:14px 16px}
+.hb h4{margin:0 0 6px;font:700 14px "Inter Tight",sans-serif;color:var(--c)}
+.hb ul{list-style:none;padding:0;margin:0}
+.hb li{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:0;padding:7px 0;border-bottom:1px solid var(--line)}
+.hb li:last-child{border:0}
+.mini{font:600 12px Inter,sans-serif;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:6px 9px;cursor:pointer;flex:none;min-height:32px}
+.fun{display:grid;gap:6px;margin-top:20px}
+.fs{display:grid;grid-template-columns:minmax(0,var(--w)) minmax(0,1fr);gap:16px;align-items:stretch}
+.fbar{background:var(--c);color:var(--fc,#042f34);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;justify-content:center;min-height:96px;margin-left:calc((100% - 100%) / 2)}
+.fbar b{font:700 12px "Inter Tight",sans-serif;opacity:.75}
+.fbar strong{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(22px,2.6vw,30px);line-height:1.05}
+.fdet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;font-size:14px;align-content:center;border-bottom:1px solid var(--line);padding:8px 0}
+.fdet b{display:block;font-size:12px;color:var(--mute)}
+.fdet .angs{display:flex;flex-wrap:wrap;gap:4px}
+.fdet .angs span{font-size:11px;font-weight:700;padding:2px 7px;border-radius:10px;background:var(--c2);color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.fcard{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
+.split{display:grid;gap:8px;margin:10px 0}
+.split div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px}
+.split i{height:14px;border-radius:7px;background:var(--teal);display:block}
+.split em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.aud,.seq{padding-left:20px;margin:8px 0 0;font-size:14px}
+.aud li,.seq li{margin-bottom:8px}
+.aud b,.seq b{display:block;font-size:15px}
+@media(max-width:1000px){.fgrid{grid-template-columns:minmax(0,1fr)}.fs{grid-template-columns:minmax(0,1fr)}.fbar{min-height:0}.fdet{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px}
+.lane{padding:18px;position:relative;color:#0b1f22}
+.lane:first-child{border-radius:14px 0 0 14px}.lane:last-child{border-radius:0 14px 14px 0}
+.lane:nth-child(1){background:#fff1c4}.lane:nth-child(2){background:var(--mint)}.lane:nth-child(3){background:#d9e6ff}.lane:nth-child(4){background:var(--teal);color:#e4eef0}
+.lane:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:24px;height:24px;background:inherit;transform:translateY(-50%) rotate(45deg);z-index:1}
+.lane h3{font-size:26px}
+.lane .k{font:700 12px "Inter Tight",sans-serif;opacity:.7}
+.lane ul{font-size:14px;padding-left:18px;margin:8px 0 0}
+.lane .angs{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.lane .angs span{font-size:11px;font-weight:700;padding:3px 8px;border-radius:10px;background:var(--c);color:#fff}
+.mult{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:16px}
+.sl{display:grid;gap:4px;margin-bottom:14px}
+.sl label{font-weight:600;display:flex;justify-content:space-between}
+input[type=range]{width:100%;accent-color:var(--teal);height:28px}
+.big{background:var(--teal);color:#e4eef0;border-radius:16px;padding:24px;text-align:center}
+.big strong{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(64px,10vw,120px);line-height:1;color:var(--yel)}
+.big .eq{font-size:15px;color:#a9c6c9;margin-top:6px}
+.blocks{display:flex;flex-wrap:wrap;gap:3px;margin-top:14px;justify-content:center}
+.blocks i{width:10px;height:16px;border-radius:2px;background:var(--mint);display:block}
+.copy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.cp{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:16px}
+.cp blockquote{margin:6px 0 10px;white-space:pre-line;font-size:16px}
+.cp .hl{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:700;border-bottom:2px solid var(--ink);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+.route{display:grid;gap:8px;margin-top:8px}
+.route div{border-radius:10px;padding:12px 14px;font-size:15px;color:#0b1f22}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.rule{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.rule b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:24px;line-height:1.1;margin-bottom:6px}
+.rule span{font-size:15px;color:var(--mute)}
+footer{background:var(--teal);color:#a9c6c9;font-size:14px}
+@media(max-width:1000px){.jr{grid-template-columns:minmax(0,1fr)}.proven{grid-template-columns:minmax(0,1fr)}.streams{grid-template-columns:repeat(2,minmax(0,1fr))}.wall,.who{grid-template-columns:minmax(0,1fr)}.detail{position:static;order:-1}.angles{grid-template-columns:repeat(2,minmax(0,1fr))}.lanes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lane,.lane:first-child,.lane:last-child{border-radius:14px}.lane::after{display:none}.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.mosaic{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.t1{grid-column:1/3;grid-row:auto;min-height:240px}.t4{grid-column:1/3}.hooks,.copy,.two,.mult,.dd,.why{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.ang.lead1{grid-column:auto}.streams,.angles,.lanes,.rules,.mosaic{grid-template-columns:minmax(0,1fr)}.t1,.t4,.ang.lead1{grid-column:auto}.cards{grid-template-columns:minmax(0,1fr)}.frow>b{width:100%}table{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.cc{transition:transform .15s}.cc:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+<h1>Hard to miss. <i>Harder to forget.</i></h1>
+<p class="lead">Atrium is the creative agency for hospitality. We build restaurant and hotel brands the city can’t stop seeing, and can’t stop talking about. Strategy, film, photography and every channel, from one team.</p>
+<div class="mosaic">
+<div class="tile t1"><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#042f34" stroke-width="3"><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="55" opacity=".6"/><circle cx="100" cy="100" r="80" opacity=".35"/><circle cx="100" cy="100" r="98" opacity=".18"/></g><circle cx="100" cy="100" r="16" fill="#042f34"/></svg><b>The system we lead with</b><strong>The attention game</strong><span>Make the city see you, want you and talk about you. The best creative in the market, everywhere future guests already are.</span></div>
+<div class="tile t2"><b>Creative direction</b><strong>A voice of their own</strong><span>We learn who they are and who they’re for, then say it in a way no one else can.</span></div>
+<div class="tile t3"><b>Every channel</b><strong>Every touchpoint</strong><span>Feed, menu, website, email, the room: one brand, how they want to be seen.</span></div>
+<div class="tile t4"><b>The platform</b><strong>One team. One place for everything.</strong><span>What used to take a stack of tools and five vendors now lives in one platform we run for them. Content, social, email and SMS, reviews and ads in one place, cost-effective by design.</span></div>
+</div>
+<div class="diff"><span>Hospitality is all we do</span><span>Strategy + creative direction on every shoot</span><span>On-site production</span><span>Top of mind, every channel</span><span>We’re humans</span></div>
+</div></header>
+<nav><div class="scroll">
+<a href="#platform">Campaign line</a><a href="#flagship">Flagship ads</a><a href="#idea">The idea</a><a href="#doors">Doors</a><a href="#series">Series</a><a href="#who">Who &amp; why</a><a href="#angles">Angles</a><a href="#journey">How guests think</a><a href="#proven">Owner callout</a><a href="#category">By category</a><a href="#concepts">Concept wall</a><a href="#standards">Creative standards</a><a href="#hooks">Openers</a><a href="#funnel">Funnel</a><a href="#multiply">Multiplier</a><a href="#copy">Ad copy</a><a href="#form">Lead form</a><a href="#rules">Rules</a>
+</div></nav>
+
+<section class="band" id="platform"><div class="wrap">
+<h2>One line. Every ad signs off with it.</h2>
+<p class="lead">Owners don’t ask us for content. They ask to be known and to stay known. So the campaign stands on two halves, and every ad lives in one of them.</p>
+<div class="plat">
+<div class="half"><div class="hh"><span>Half one</span><strong>Hard to miss.</strong></div><p class="hd">Presence. The city sees you on every screen it looks at.</p><div class="lines" id="lk"></div></div>
+<div class="half rem"><div class="hh"><span>Half two</span><strong>Harder to forget.</strong></div><p class="hd">Memory. You’re the first name when someone asks where to go.</p><div class="lines" id="lr"></div></div>
+</div>
+<div class="endcard"><div class="ec"><b>ATRIUM</b><i>Hard to miss. Harder to forget.</i></div><p class="note">One end card, every ad, no variations. 100 different ads still add up to one campaign. That repetition is the proof of what we sell.</p></div>
+</div></section>
+
+<section class="band soft" id="flagship"><div class="wrap">
+<h2>Flagship ads: shoot these first</h2>
+<p class="lead">Eight ads written to production. Every shot, every super, every sound cue. Pick one, brief the team, roll.</p>
+<div class="tabs" id="ftabs"></div>
+<div class="fl" id="fpane"></div>
+</div></section>
+
+<section class="band" id="idea"><div class="wrap">
+<h2>The real problem: owners don’t shop for agencies. They get jealous.</h2>
+<p class="lead">A city has only a few thousand owners, and Meta can’t reliably find them. Nobody hires a creative agency because an ad pitched them. They see a place down the street suddenly look incredible and ask “who did that?” So our ads don’t pitch. They do three jobs.</p>
+<div class="three">
+<div style="background:var(--yel)"><b>1 · Fame</b><strong>Make our clients’ places famous</strong><span>Run the work to the whole city, diners included. Owners notice what their guests are watching.</span></div>
+<div style="background:var(--mint)"><b>2 · Signature</b><strong>Sign the work</strong><span>Every film ends like a credit: “Directed by Atrium.” No pitch. The owner connects the dots.</span></div>
+<div style="background:#d9e6ff"><b>3 · Doors</b><strong>Open doors only an owner walks through</strong><span>Not “contact an agency.” Things an owner wants: a feature, a seat, a season slot.</span></div>
+</div>
+<p class="note" style="margin-top:14px">Why past leads were weak: a generic “get marketing help” form invites anyone. A door only an owner wants filters itself before the form even opens.</p>
+</div></section>
+
+<section class="band soft" id="doors"><div class="wrap">
+<h2>Five doors: how a jealous owner raises a hand</h2>
+<p class="lead">Each door is the call to action for warm and hot ads, and each one qualifies the lead by design.</p>
+<div class="doors" id="drs"></div>
+</div></section>
+
+<section class="band" id="series"><div class="wrap">
+<h2>Signature series: ideas big enough to own</h2>
+<p class="lead">One-off ads fade. A named series becomes something the city recognises as ours. Pick two or three and run them all year.</p>
+<div class="series" id="srs"></div>
+<h3 style="margin-top:28px">Finding owners when Meta can’t</h3>
+<div class="find" id="fnd"></div>
+</div></section>
+
+<section class="band" id="who"><div class="wrap who">
+<div class="persona">
+<h3>Who we’re talking to</h3>
+<p style="color:#cfe0e2">The operator who’s proud of their place and wants the world to see it the way they do.</p>
+<ul>
+<li>Cares about the brand and every touchpoint, from the plate to the playlist</li>
+<li>Very visual: judges an agency by its work in the first 3 seconds</li>
+<li>Wants to be represented right, not just posted</li>
+<li>Building something bigger: a second location, a hotel, a concept people travel for</li>
+<li>Doesn’t want a data lecture; wants a team they trust with their name</li>
+</ul>
+</div>
+<div>
+<h2>Why they choose Atrium</h2>
+<div class="why">
+<div><b>The work</b><span>They see it first. The visuals open the door.</span></div>
+<div><b>Clients who grew</b><span>KC places people talk about, with Atrium behind how they’re seen.</span></div>
+<div><b>We get them</b><span>We learn the audience and the culture before a camera comes out.</span></div>
+<div><b>A real voice</b><span>Their brand sounds like them on every channel.</span></div>
+<div><b>One team</b><span>Strategy, creative, production and distribution under one roof.</span></div>
+<div><b>One platform</b><span>Everything we manage for them in one place, instead of a pile of tools.</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="band soft" id="angles"><div class="wrap">
+<h2>10 angles, each a way to be seen</h2>
+<p class="lead">Every ad plants one of these ideas. The attention game leads, so it gets the most concepts. Tap an angle to filter the wall.</p>
+<div class="angles" id="angs"></div>
+</div></section>
+
+<section class="band soft" id="journey"><div class="wrap">
+<h2>How guests think: remember, choose, come back</h2>
+<p class="lead">This is Atrium’s own playbook for how people pick a place. Sharing it in ads shows owners we understand their guests better than anyone. Every panel is a set of ads.</p>
+<div class="jr">
+<div class="jp"><span class="k">1 · REMEMBER</span><h3>Memory is built by repetition</h3>
+<div class="ladder"><div style="width:18%"><b>1–2</b> noticed</div><div style="width:42%"><b>3–5</b> recognized</div><div style="width:70%"><b>6–10</b> familiar</div><div style="width:100%"><b>10+</b> craved, recalled unprompted</div></div>
+<p class="note">Rule of thumb from our playbook: consistency beats one viral post.</p>
+<ul class="ja"><li>“People remember a restaurant after the tenth time they see it.”</li><li>“How people remember a restaurant.”</li></ul></div>
+<div class="jp"><span class="k">2 · CHOOSE</span><h3>Nobody picks from 100. They pick from 3.</h3>
+<div class="dots" id="dots" aria-hidden="true"></div>
+<p class="note">The shortlist is built before hunger strikes, and decided differently on a scroll, a friend’s tip or date-night research.</p>
+<ul class="ja"><li>“10 moments people decide where to eat.”</li><li>“Date night is decided by a photo of the room.”</li></ul></div>
+<div class="jp"><span class="k">3 · COME BACK</span><h3>Regulars are made, not lucky</h3>
+<ol class="tl"><li><b>Visit 1</b>the first impression</li><li><b>24–72 hours</b>a welcome that invites them back</li><li><b>60 days</b>a reason to return now</li><li><b>Visit 5</b>recognized, a regular</li></ol>
+<ul class="ja"><li>“The 72 hours after a first visit decide if they come back.”</li><li>“Followers are rented. Your guest list is owned.”</li></ul></div>
+</div>
+<button type="button" class="btn" id="jgo" style="margin-top:16px">See the 13 guest concepts</button>
+</div></section>
+
+<section class="band" id="proven"><div class="wrap">
+<h2>What already worked: the owner callout</h2>
+<p class="lead">Our past winner named the owner and the city, then listed what they want: buzz, a standout brand, more bookings. It works because the first words do the targeting and every line after is a desire, not a pain.</p>
+<div class="proven">
+<div class="build">
+<div class="bl"><label for="cw">Who</label><select id="cw"></select></div>
+<div class="bl"><label for="cc">City</label><select id="cc"></select></div>
+<fieldset class="bl"><legend>Pick up to 3 things they want</legend><div id="cd" class="dz"></div></fieldset>
+<div class="bl"><label for="ce">Close</label><select id="ce"></select></div>
+<div class="outline"><span id="cout"></span><button type="button" class="btn" id="ccopy">Copy line</button></div>
+<p class="note">Paste the original winning ad’s exact wording into the hook bank once you find it, so the team can see the real one.</p>
+</div>
+<div class="phone"><div class="pscreen"><div class="ptxt" id="ptxt"></div><div class="pimg"></div><div class="pend">ATRIUM</div></div></div>
+</div>
+</div></section>
+
+<section class="band" id="category"><div class="wrap">
+<h2>Ads by category: same cuisine, never the same brand</h2>
+<p class="lead">Each category ad speaks straight to one kind of owner and proves range at the same time. The client line-up is the proof; the point is that yours would look like no one else.</p>
+<div class="cats" id="cats"></div>
+<p class="note" style="margin-top:12px">Meta can’t target “Mexican restaurant owner” reliably, so the opener does the targeting: name the category in the first line. Run the Spanish cut alongside the English one for Mexican and Latin concepts.</p>
+</div></section>
+
+<section class="band" id="concepts"><div class="wrap">
+<h2>The concept wall</h2>
+<p class="lead">112 ads, drawn as the frame they’ll be. Stage = who sees it. Effort uses your edit codes: L, M, H.</p>
+<div class="filters">
+<div class="frow" id="fa"></div>
+<div class="frow" id="fs"></div>
+<div class="frow" id="fe"></div>
+<div class="frow" id="ff"></div>
+</div>
+<p class="count" id="cnt"></p>
+<div class="wall">
+<div class="cards" id="cards"></div>
+<aside class="detail" id="det" aria-live="polite"></aside>
+</div>
+<p class="note" style="margin-top:14px">Client names, quotes and footage only with the client’s OK.</p>
+</div></section>
+
+<section class="band soft" id="standards"><div class="wrap">
+<h2>Creative standards: we’re a cool creative agency, so are our ads</h2>
+<p class="lead">If a client wouldn’t be proud to share it, it doesn’t run.</p>
+<div class="dd">
+<div class="do"><h3>Always</h3><ul>
+<li>The work in frame 1: a dish, a room, a face</li>
+<li>Music-led, cinematic pacing; feels like content, not an ad</li>
+<li>Owners and chefs as the heroes, Atrium as the team behind them</li>
+<li>Type set like a magazine: few words, real hierarchy</li>
+<li>One idea per ad, said with confidence</li>
+<li>Works with sound off and sound on</li>
+<li>End on the one card: “ATRIUM. Hard to miss. Harder to forget.”</li>
+<li>Short declaratives. If a line needs an exclamation mark, it isn’t strong enough</li>
+</ul></div>
+<div class="dont"><h3>Never</h3><ul>
+<li>Pain-point openers: “Struggling with…?”, “Tired of…?” (asking what they <i>want</i> is fine: see the owner callout)</li>
+<li>Slow nights, discounts, fighting for pennies</li>
+<li>Dashboards, charts or numbers as the hero</li>
+<li>Stock footage, fake skits, cringe trends</li>
+<li>“Tap below!”, countdowns, fake scarcity, emoji copy, “Let’s make…” templates, “elevate”, “take it to the next level”</li>
+<li>Talking down to owners or about other agencies</li>
+<li>Showing a client in a bad light, even as a “before”</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="hooks"><div class="wrap">
+<h2>Openers: 55 first lines</h2>
+<p class="lead">Record 3 per video: same body, different first line. Confident statements, or questions about what they want. Never questions about problems.</p>
+<div class="hooks" id="hb"></div>
+</div></section>
+
+<section class="band soft" id="funnel"><div class="wrap">
+<h2>The funnel: from stranger to client</h2>
+<p class="lead">Five stages. Each has its own audience, its own ads, its own ask and one number the team watches. Owners never see the numbers; the team lives by them.</p>
+<div class="fun" id="fun"></div>
+<div class="fgrid">
+<div class="fcard"><h3>Budget split</h3><div class="split" id="split"></div><p class="note">Start here, then move money toward the stage with the cheapest qualified leads. Below about $1,500 a month, run only stages 1 and 3.</p></div>
+<div class="fcard"><h3>Audiences, built in order</h3><ol class="aud">
+<li><b>Broad city</b>Kansas City or Houston metro, 25–65, no interests. The creative does the targeting.</li>
+<li><b>Dream list</b>Upload the 300 places you want most as a custom audience; aim for a few hundred matched contacts.</li>
+<li><b>Video viewers</b>Watched 50%+ of any flagship, last 30 and 180 days.</li>
+<li><b>Engagers</b>Instagram and Facebook profile engagers, site and Sauced visitors, last 180 days.</li>
+<li><b>Hand-raisers</b>Opened a door form but didn’t finish; anyone who nominated for Sauced.</li>
+<li><b>Exclude</b>Current clients, team, and anyone already in the sales app.</li></ol></div>
+<div class="fcard"><h3>Sequencing: every film has a sequel</h3><ol class="seq">
+<li><b>See</b>Watch Ten Times or Who shot that? cold.</li>
+<li><b>Recognise</b>Two to five days later, the matching static or carousel finds them.</li>
+<li><b>Believe</b>A client story or founder film: the people behind it.</li>
+<li><b>Ask</b>A door: Sauced feature, First Look or The Season.</li>
+<li><b>Talk</b>Same-day reach-out from the sales app; not ready goes to nurture.</li></ol></div>
+</div>
+<p class="note" style="margin-top:14px">Starting numbers are rules of thumb, not benchmarks. Replace them with your own after the first 30 days of data in Supermetrics.</p>
+</div></section>
+
+<section class="band" id="multiply"><div class="wrap">
+<h2>Put the creative bandwidth to work</h2>
+<p class="lead">Concepts × openers × copy × placements. Move the sliders to see how many distinct ads one batch makes.</p>
+<div class="mult">
+<div>
+<div class="sl"><label for="m1">Concepts shot <output id="o1"></output></label><input type="range" id="m1" min="1" max="112" value="12"></div>
+<div class="sl"><label for="m2">Openers per concept <output id="o2"></output></label><input type="range" id="m2" min="1" max="5" value="3"></div>
+<div class="sl"><label for="m3">Primary text versions <output id="o3"></output></label><input type="range" id="m3" min="1" max="3" value="2"></div>
+<div class="sl"><label for="m4">Placements (9:16, 4:5) <output id="o4"></output></label><input type="range" id="m4" min="1" max="2" value="1"></div>
+<p class="note">Meta rotates text versions inside one ad, so live ads = concepts × openers. Keep 6–8 live per ad set and rotate fresh ones in as others tire.</p>
+</div>
+<div class="big"><strong id="tot"></strong><div class="eq" id="eq"></div><div class="blocks" id="blk" aria-hidden="true"></div></div>
+</div>
+</div></section>
+
+<section class="band soft" id="copy"><div class="wrap">
+<h2>Ad copy by angle</h2>
+<p class="lead">Short, confident, editorial. The first line carries it: mobile cuts at about 125 characters.</p>
+<div class="copy" id="cpy"></div>
+</div></section>
+
+<section class="band" id="form"><div class="wrap two">
+<div>
+<h2>Lead form: an invitation, not a survey</h2>
+<p>Higher intent form type. Intro: “Tell us about your place. We’ll come back with ideas.” Sales still gets what it needs to qualify.</p>
+<table><thead><tr><th>Question</th><th>Answers</th></tr></thead><tbody id="fq"></tbody></table>
+</div>
+<div>
+<h3>Routing</h3>
+<div class="route">
+<div style="background:#ffe0d8"><b>Early-stage or role = Other</b><br>Thank-you + selected work; into the nurture sequence</div>
+<div style="background:#fff1c4"><b>$60k–$100k / month</b><br>Creative call, qualify on the call</div>
+<div style="background:var(--mint)"><b>$100k–$300k / month</b><br>Sweet spot: book a creative session</div>
+<div style="background:var(--teal);color:#e4eef0"><b>$300k+, multi-location or hotel</b><br>Carlos reaches out personally, same day</div>
+</div>
+<p class="note" style="margin-top:12px">“How do you want people to see your place?” is the best opening line for the call. Use their words.</p>
+</div>
+</div></section>
+
+<section class="band soft" id="rules"><div class="wrap">
+<h2>Production and testing rules</h2>
+<div class="rules" id="rl"></div>
+</div></section>
+<footer class="band"><div class="wrap">Built on Atrium’s Positioning (the 3Ps), Offer &amp; Pricing, Marketing Strategy, the Archetype Library, the Atrium Platform and atriumad.com.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const A={
+ATTENTION:['The attention game','Atrium makes places the city can’t stop talking about.'],
+WORK:['Lead with the work','Their work is the best I’ve seen. I want that.'],
+SUCCESS:['Client success','Places like mine grew with Atrium. Mine could be next.'],
+GUESTS:['How guests think','They understand how people choose, remember and come back.'],
+CATEGORY:['By category','They know my kind of place, and they’d make mine look like no one else.'],
+VOICE:['A voice of their own','They’d get who we are and say it better than we can.'],
+TOUCH:['Every touchpoint','My brand would feel like one thing everywhere.'],
+SYSTEM:['One team, one platform','Everything handled by one team, in one place.'],
+NEXT:['What’s next','This is the team for where we’re going.'],
+CULTURE:['Founder & culture','These are hospitality people. They’re one of us.']};
+const FM={cine:'Cinematic film',reel:'Showreel',bts:'Making-of',yap:'Solo yap',duo:'Yap with company',sa:'Sauced cut',ev:'Brand evolution',cs:'Case film',te:'Owner story',tp:'Touchpoint montage',sc:'Platform walkthrough',ser:'Signature series',inv:'Invitation',br:'Breakdown reel',call:'Owner callout',tri:'Side-by-side trio',ms:'Milestone film',sp:'Client spotlight',sys:'System film',car:'Editorial carousel',st:'Editorial static'};
+const C=[
+['ATTENTION','cine','Cold','H','Make them talk about you.','Full rooms, a line out the door, phones up filming the dish, slow push on the plate',['The dish everyone films','The room people want to be seen in','The guests posting it','Title: “The attention game.” Atrium end card']],
+['ATTENTION','yap','Cold','L','Attention is the new reservation book.','Carlos in a full dining room, warm light, one idea',['Places people talk about stay full','Attention is made, not luck','That’s what we build','End: See the work']],
+['ATTENTION','duo','Cold','M','Why do some restaurants become the place?','Carlos and a chef at the pass after service',['The chef’s answer','Carlos: the story people repeat','B-roll of the work','End card']],
+['ATTENTION','bts','Cold','M','We designed a dish for the camera.','Creative direction with the chef on one signature visual moment',['The idea','Testing the pour, the pull, the flame','The shot that went everywhere','End card']],
+['ATTENTION','sa','Cold','M','The spots Kansas City can’t stop talking about.','Sauced episode cut, Powered by Atrium end card',['The place','The people','The dish','Powered by Atrium']],
+['ATTENTION','cine','Cold','M','Opening night, made to be seen.','Launch content montage: doors open, first plates, first guests',['Before doors','First service','The city arriving','End: launches by Atrium']],
+['ATTENTION','car','Warm','L','How a restaurant becomes the place everyone posts.','Editorial carousel, one big image per slide',['The dish people film','The room people want to be in','The story people repeat','Content that keeps it everywhere','Let’s talk']],
+['ATTENTION','st','Warm','L','Be the name the city says first.','Hero plate full-bleed, one serif line',['One image, one line']],
+['ATTENTION','reel','Cold','M','Seen everywhere.','Rapid montage of client work across feeds, screens, streets',['Feed','Stories','The street','End card']],
+['WORK','reel','Cold','H','This is what we make.','Showreel: no words, music-led, best 20 shots of the year',['Hospitality is all we do','End card: See the work']],
+['WORK','cine','Cold','H','A hotel, in 30 seconds.','Hotel Kansas City film excerpt (with permission)',['Arrival','Details','The feeling','End card']],
+['WORK','ev','Cold','M','A new way to be seen.','Brand evolution: old identity dissolves into the new one, no judgment',['Then','The direction','Now','Brand by Atrium']],
+['WORK','cs','Warm','M','A year with Taco Naco.','Case film: owners, shoots, the community that grew around it',['Who they are','What we built together','How the city responded','Owner line']],
+['WORK','car','Warm','L','Selected work, 2026.','Portfolio carousel, one client per slide',['Client hero shots','Let’s talk']],
+['WORK','st','Warm','L','Shot by Atrium.','Single hero photograph, tiny wordmark',['The photo is the ad']],
+['WORK','te','Warm','M','“From day one, we connected with their energy and creativity.”','Taco Naco owner (with permission), B-roll of work',['Owner in their own words','The work','End card']],
+['GUESTS','br','Cold','M','Nobody picks from 100 restaurants. They pick from 3.','Carlos to camera; on-screen 100 dots shrink to a shortlist of three',['Friday night, the shortlist','How places get on it','Before anyone is hungry','End card']],
+['GUESTS','yap','Cold','L','People don’t remember a restaurant once. They remember it after the tenth time they see it.','Carlos, with cuts of the same client showing up in feed, stories, Google',['Seen once: noticed','Seen again: recognized','Seen everywhere: craved','That’s what consistency builds']],
+['GUESTS','car','Warm','L','How people remember a restaurant.','Editorial carousel, one memory per slide',['The dish they describe to friends','The room they picture','How it made them feel','The story they repeat','Seen again and again']],
+['GUESTS','br','Cold','M','10 moments people decide where to eat.','Breakdown reel cycling through the moments with client footage',['Hungry right now','Scrolling, not hungry','A friend’s recommendation','Planning date night','Something new','…and five more']],
+['GUESTS','yap','Cold','L','Date night is decided by a photo of the room.','Carlos in a candlelit dining room, ambiance shots',['Occasions are researched','The room sells the night','We shoot for the occasion']],
+['GUESTS','duo','Cold','M','We asked diners why they keep going back.','Street and table interviews with guests at client restaurants',['Guest answers','The pattern','What owners can learn']],
+['GUESTS','br','Warm','M','The 72 hours after a first visit decide if they come back.','Breakdown: the welcome message, the menu highlight, the invitation back',['Visit one','The welcome','The second visit']],
+['GUESTS','car','Warm','L','How a guest becomes a regular.','Carousel timeline: first visit → welcome → 60 days → fifth visit',['First visit','The welcome','The nudge at 60 days','Recognized at visit five','Regular']],
+['GUESTS','yap','Warm','L','Followers are rented. Your guest list is owned.','Carlos at the bar, simple and direct',['Platforms change','Your guest list stays','We build both']],
+['GUESTS','tri','Cold','M','Gen Z, millennials and boomers choose restaurants differently.','Trio: TikTok, Instagram and Google, each with its own look',['Gen Z: the feed','Millennials: photos + reviews','Boomers: Google + word of mouth','We speak to all of them']],
+['GUESTS','duo','Cold','M','What makes a restaurant unforgettable?','Carlos asks chefs and owners the same question',['Five answers','The common thread','End card']],
+['GUESTS','st','Warm','L','Be on the shortlist before they’re hungry.','Three plates in a row, one highlighted, serif line',['One image, one line']],
+['GUESTS','call','Cold','L','Restaurant owners: want to be the place people remember, choose and come back to?','Owner callout over client footage',['Who','Remember, choose, come back','The work','Let’s talk']],
+['GUESTS','cine','Cold','H','Nobody decides on the first look.','Ten Times: the same place seen ten times across a guest’s week (see flagship)',['Day 1 to day 10','The guest walks in','End card']],
+['WORK','reel','Cold','M','We did.','Who shot that? showreel with a real comment as the payoff (see flagship)',['Montage','“who shot this??”','We did.']],
+['GUESTS','sc','Cold','M','Be one of three.','The Shortlist: a Friday group chat picks three names (see flagship)',['The question','Three names','The winning room']],
+['CATEGORY','tri','Cold','M','We don’t have a style. You do.','Nothing Alike: three Mexican kitchens, three brands (see flagship)',['Same cuisine','Same city','Nothing alike']],
+['ATTENTION','bts','Cold','M','Nobody posts a menu. They post a moment.','The Signature: designing a moment with a chef (see flagship)',['Sketch','Test','Opening night','Everywhere']],
+['ATTENTION','reel','Cold','M','Top of mind is a weekly job.','One client’s week scrolling past on every channel, Monday to Sunday',['Monday to Sunday','Every screen','End card']],
+['VOICE','st','Cold','L','Unmissable is a decision.','Three client crops with no logos; you still know whose they are',['No logo','One line']],
+['TOUCH','cine','Cold','H','Brand is what’s left after the meal.','Mood film: the door closing behind guests, laughter on the sidewalk',['Last bite','The walk out','What stays']],
+['ATTENTION','call','Cold','L','Houston restaurant owner: want to generate buzz, become the spot people talk about, and fill more tables?','Bold callout text over the client’s best food shot, Carlos voiceover or on camera',['Line 1: who + city','Lines 2–4: three things they want','Flash of the work','End: let’s talk']],
+['ATTENTION','call','Cold','L','Kansas City restaurant owner: want more buzz, more bookings and content you’re proud of?','Same structure, KC footage',['Who + city','Three wants','The work','Let’s talk']],
+['CATEGORY','call','Cold','L','Mexican restaurant owners in KC: want to stand out, pack the room and look like no one else?','Callout over Taco Naco / T’ÄHÄ / Don Chuy’s shots',['Who + city','Three wants','Three clients, three looks','Let’s talk']],
+['CATEGORY','call','Cold','L','Dueños de restaurantes en Houston: ¿quieren más reservas, más ruido y una marca que se vea increíble?','Spanish callout, Carlos on camera',['Quién + ciudad','Tres deseos','El trabajo','Hablemos']],
+['CATEGORY','call','Cold','L','Hotel GMs in Kansas City: want guests to see your hotel the way you do?','Callout over hotel film footage',['Who + city','What they want','The film','Let’s talk']],
+['NEXT','call','Hot','L','Opening a new location in Houston? Want it packed from night one?','Callout over opening-night footage',['The milestone','What they want','Launch work','Let’s talk']],
+['SUCCESS','call','Warm','L','KC owners: want your place to be the next one people can’t stop talking about?','Callout, then fast cut of client success moments',['Who + city','The want','Client moments','Let’s talk']],
+['WORK','ser','Cold','H','Directed by Atrium.','Who shot that? A pure client film, no pitch, ending on a film-style credit',['The film, uninterrupted','Client name','Credit: Directed by Atrium']],
+['ATTENTION','ser','Cold','H','A love letter to ___.','Love Letters: a short film for a place we admire that isn’t a client, gifted to the owner',['Why we love this place','The film','Gifted, with the owner’s OK','Made with love by Atrium']],
+['ATTENTION','ser','Cold','H','The Signature: designing the moment everyone films.','From sketch with the chef to the first night guests pull out their phones',['The idea on paper','Testing it in the kitchen','The first table that films it']],
+['GUESTS','ser','Cold','M','Regulars: the people who never stopped coming back.','Portrait series: one regular, their table, their order, their reason',['Meet the regular','Their order','Why they come back']],
+['GUESTS','ser','Cold','M','The first three seconds of ___.','What a guest sees before deciding: the sidewalk, the search result, the feed',['Sidewalk','Search','Feed','Decision made']],
+['SUCCESS','ser','Warm','L','Cover story: ___.','Sauced magazine-style cover with the owner on it',['The cover','One line about them','Read the story']],
+['NEXT','ser','Cold','H','Opening Night, episode one.','Docu-series following a launch from empty room to first service',['Empty room','The build','Doors open']],
+['TOUCH','ser','Cold','M','The Walk-In: one take, sidewalk to last bite.','Guest point-of-view single take through every touchpoint',['The door','The host','The table','The plate']],
+['ATTENTION','inv','Warm','L','We’re filming the places KC can’t stop talking about. Is yours next?','Sauced clips, then an invitation card',['Sauced highlights','The invitation','Nominate your place']],
+['NEXT','inv','Hot','L','Atrium is taking on five new places this season.','Serif type on teal, cut with this year’s best work',['The work','Five places','Apply for the season']],
+['VOICE','inv','Warm','L','Send us your place. Carlos will send back how he’d shoot it.','Carlos at his desk recording a First Look for a real restaurant',['A First Look being made','What you get back','Send yours']],
+['CULTURE','inv','Warm','M','The Owners’ Table: twelve seats, one night.','Film of the last dinner: owners at one long table',['The table','The conversation','Request a seat']],
+['SUCCESS','inv','Cold','L','Nominations are open: the Sauced 25.','List reveal styling, last year’s places',['What the list is','Who’s been on it','Nominate']],
+['CATEGORY','inv','Cold','L','Crossroads restaurant owners: we’re filming your neighborhood next.','Neighborhood b-roll, street signs, familiar doors',['The neighborhood','We’re coming','Put your place on the list']],
+['CATEGORY','tri','Cold','M','Three Mexican restaurants. None of them look the same.','Three vertical panels: Taco Naco, T’ÄHÄ, Don Chuy’s, each in its own palette, type and music',['Panel 1: Taco Naco’s energy','Panel 2: T’ÄHÄ’s mood','Panel 3: Don Chuy’s warmth','Line: same cuisine, three voices','End: yours would be the fourth']],
+['CATEGORY','yap','Cold','L','Restaurantes mexicanos en Kansas City: ninguno se ve igual.','Carlos in Spanish, at a client’s taquería, B-roll of three clients',['Hemos trabajado con cocinas mexicanas muy distintas','Cada una con su propia voz','La tuya sería única también']],
+['CATEGORY','car','Warm','L','We’ve shot Mexican kitchens across KC. Here’s how each found its own look.','Carousel: one client per slide, each slide styled in that client’s brand',['Taco Naco','T’ÄHÄ','Don Chuy’s','What makes each one theirs','Let’s talk']],
+['CATEGORY','cine','Cold','H','For hotels with a point of view.','Hotel Kansas City film excerpt, title: hotels by Atrium',['Arrival','The details only this hotel has','End: hotels by Atrium']],
+['CATEGORY','tri','Cold','M','Pizza, brunch, Mediterranean. Three kitchens, three personalities.','Trio: Old Shawnee Pizza, Chick-in-Waffle, Jerusalem Cafe',['Neighborhood institution','Weekend ritual','Family table','Every place sounds like itself']],
+['CATEGORY','reel','Cold','M','Coffee shops that feel like somewhere.','Grand Coffee montage: pours, regulars, the room in morning light',['The pour','The regulars','The room','Coffee by Atrium']],
+['CATEGORY','cs','Warm','M','A market that looks as fresh as it is.','Farm Fresh Market: produce, the aisles, the people',['The produce','The people','The brand everywhere']],
+['CATEGORY','st','Warm','L','Mexican kitchens we’ve worked with.','Grid of three client hero shots, each distinct, one serif line',['One image, one line']],
+['CATEGORY','duo','Cold','M','Why no two of our restaurants look alike.','Carlos and the creative team flipping through three clients’ work',['Same cuisine','Different owners, guests, stories','So different work']],
+['SUCCESS','cs','Cold','H','How Taco Naco became a KC favorite.','Case film: the owners, the shoots, the community around it, the full room today',['Where they started','The voice we built together','The city showing up','Owner line, end card']],
+['SUCCESS','te','Warm','M','“The brunch campaign moved real revenue. Not followers. People sitting down on Sunday mornings.”','T’ÄHÄ owner (with permission), full Sunday brunch room',['Owner quote','The campaign creative','Sunday morning, full tables','End card']],
+['SUCCESS','ms','Cold','M','Opening location two.','Milestone film: keys, build-out, first service at the new place, team hugging',['The first location','The decision','Opening day','We were there for both']],
+['SUCCESS','ms','Cold','M','The week everyone found out about ___.','The moment a piece went viral: comments, the line, the owner’s face',['The post','The city reacting','The room that night']],
+['SUCCESS','cine','Cold','H','A film for Hotel Kansas City.','Hotel film excerpt with a quiet title card naming the client',['The film','Client name','Atrium end card']],
+['SUCCESS','sp','Warm','M','Client spotlight: Don Chuy’s.','Recurring series: one client per episode, owner + the work + what’s next',['Meet the owner','The work','What’s next','Series end card']],
+['SUCCESS','duo','Warm','M','One year in, with ___.','Carlos and an owner looking back at the first post vs. now',['Day one','What we built','What’s next together']],
+['SUCCESS','car','Warm','L','Client stories, 2026.','Carousel: one client per slide, hero image + one line of what changed',['Taco Naco','T’ÄHÄ','Chick-in-Waffle','Hotel Kansas City','Let’s talk']],
+['SUCCESS','st','Hot','L','“A true partner.”','Owner portrait + quote, name and place (with permission)',['Quote card']],
+['SUCCESS','sa','Cold','M','From Atrium client to Sauced feature.','Sauced episode on a client, showing the brand in the wild',['The place today','The people','Powered by Atrium']],
+['VOICE','duo','Cold','M','Before we shoot anything, we sit with you.','Discovery session: Carlos and owner at a table, notebook, menu',['Who are you?','Who are your guests?','What should they feel?','Then we shoot']],
+['VOICE','bts','Cold','M','From moodboard to menu shoot.','References board dissolving into the final shots',['The references','The direction','The shoot','The result']],
+['VOICE','yap','Cold','L','Your place already has a voice. We make it impossible to miss.','Carlos close, editorial framing',['Every place has a story','We find it, shape it','Then say it everywhere']],
+['VOICE','car','Warm','L','One city. Three restaurants. Three voices.','Three clients side by side: three distinct looks',['Taco Naco','T’ÄHÄ','Jerusalem Cafe','Every brand sounds like itself']],
+['VOICE','sys','Cold','M','One voice, every channel.','The same brand line travelling: reel → email → site → menu → signage',['One idea','Every channel','Let’s talk']],
+['VOICE','te','Warm','M','“They took the time to understand who we are.”','Old Shawnee Pizza owner (with permission)',['Owner quote','The work that came from it','End card']],
+['TOUCH','tp','Cold','M','Every touchpoint, one brand.','Montage: menu, website, Instagram grid, email, signage, the room',['Menu','Feed','Inbox','The room','One brand']],
+['TOUCH','car','Warm','L','Every place a guest meets your brand.','Carousel of touchpoints, one per slide',['Google','Instagram','Website','Menu','Email','The room']],
+['TOUCH','bts','Cold','M','The menu is content too.','Menu shoot and design making-of',['Plates','Layout','Printed menu in hand']],
+['TOUCH','cine','Cold','H','How do you want to be seen?','Mood film: owners in their spaces, quiet and proud',['Faces','Spaces','Title: how do you want to be seen?']],
+['TOUCH','st','Warm','L','Your brand, everywhere it matters.','Grid of touchpoint mockups in one visual system',['One image']],
+['SYSTEM','sc','Warm','M','Everything we run for you, in one place.','Platform walkthrough: calendar, content, social, email and SMS, reviews, ads',['Open the platform','Content calendar','Channels','One login']],
+['SYSTEM','yap','Warm','L','Six tools and five vendors, or one team and one platform.','Carlos at a client’s bar',['How it used to work','How it works with us','Let’s talk']],
+['SYSTEM','duo','Warm','M','A tour of the platform with ___.','Client owner opens the portal with Carlos',['What they see','What we handle','Owner reaction']],
+['SYSTEM','sys','Cold','M','One creative team. Every channel.','Animated system: attention → in the door → back again → spending more',['The attention game','Every channel connected','Run by one team']],
+['SYSTEM','bts','Cold','M','The team you call when you need it yesterday.','Fast documentary: an owner texts an idea, the team shoots it, it’s live that night',['The idea lands','The team moves','Live the same night','We’re humans']],
+['SYSTEM','car','Warm','L','What Atrium runs for you.','System carousel in the brand palette',['Content','Social','Google','Email + SMS','Reviews','Ads','One platform']],
+['NEXT','yap','Cold','L','Good restaurants get busy. Great brands get chosen.','Carlos, wide editorial frame',['The difference','What it takes','Let’s talk']],
+['NEXT','cine','Cold','H','For the places becoming institutions.','Aspirational film: multi-location, hotel, the city at night',['Ambition','Craft','End card']],
+['NEXT','duo','Hot','M','What’s next for ___?','Owner and Carlos on the next chapter: new location, events, private dining',['The vision','What we’re building together','End card']],
+['NEXT','car','Warm','L','From one location to a brand people travel for.','Editorial carousel',['Chapter by chapter','Let’s talk']],
+['NEXT','st','Hot','L','Ready for the next chapter? Let’s talk.','Teal field, serif line, small photo',['One line']],
+['CULTURE','yap','Cold','L','Two years ago I left my 9-to-5 with a camera and a lot of conviction.','Carlos walking the West Bottoms at golden hour, archive clips from early shoots',['The leap','The first restaurant that said yes','Where Atrium is now','Where we’re going']],
+['CULTURE','yap','Cold','L','The best restaurants don’t sell food. They sell a feeling.','Carlos at a client’s bar during service, warm light',['What guests really buy','How we capture it','End card']],
+['CULTURE','yap','Cold','L','Hospitality is the next big thing. Here’s why I bet everything on it.','Carlos to camera, intercut with full rooms across clients',['Why hospitality','Why now','Why us']],
+['CULTURE','bts','Cold','M','A week in my life running a hospitality agency.','Vlog: Monday shoot, edits with the team, a Sauced visit, a client dinner',['Monday','Midweek','Friday night','Lessons']],
+['CULTURE','duo','Cold','M','Founder to founder, with ___.','Carlos and a client owner on building something from nothing',['How they started','The hardest part','What’s next']],
+['CULTURE','br','Cold','M','A creative director’s eye: why this restaurant brand works.','Carlos breaking down a great hospitality brand (not a client) with respect',['First impression','The details','What any owner can take from it']],
+['CULTURE','car','Warm','L','What two years building a hospitality agency taught me.','Founder carousel, one lesson per slide, personal photos',['Lesson per slide','Let’s talk']],
+['CULTURE','yap','Cold','L','Soy inmigrante. Los restaurantes fueron mi primer hogar aquí.','Carlos in Spanish, close and warm, at a Latino-owned client',['Mi historia','Por qué la hospitalidad','Lo que construimos']],
+['CULTURE','sa','Cold','M','Carlos inside a Houston spot.','Sauced visit with Carlos on camera, the owner, the dish',['The place','The people','The dish','Powered by Atrium']],
+['CULTURE','yap','Cold','L','I’m an immigrant. Restaurants were the first places that felt like home.','Carlos at a client’s table, close and warm',['The first place that felt like home','Why hospitality is a feeling','Why I built Atrium']],
+['CULTURE','yap','Cold','L','Hospitality is a feeling. Our job is to make people feel it before they walk in.','Carlos walking the West Bottoms',['What hospitality means','How we capture it','End card']],
+['CULTURE','bts','Cold','M','We’re humans. A day with the Atrium team.','Team on a shoot day, laughing, working',['Morning shoot','Edits','Client lunch']],
+['CULTURE','duo','Cold','M','Why we only work with hospitality.','Carlos and a teammate',['Why only hospitality','What it lets us do','End card']]];
+const H={
+ATTENTION:['Top of mind is a weekly job.','The city has a shortlist. Get on it.','Make them talk about you.','Attention is the new reservation book.','Some restaurants become the place. Here’s how.','The dish everyone films didn’t happen by accident.','Be the name the city says first.'],
+WORK:['This is what we make.','Shot by Atrium.','A hotel, in 30 seconds.','Hospitality is all we do. It shows.','Selected work, 2026.'],
+GUESTS:['Nobody decides on the first look.','Be one of three.','Nobody picks from 100 restaurants. They pick from 3.','People remember a restaurant after the tenth time they see it.','10 moments people decide where to eat.','The 72 hours after a first visit decide if they come back.','Followers are rented. Your guest list is owned.'],
+CATEGORY:['Three Mexican restaurants. None of them look the same.','Restaurantes mexicanos en Kansas City: ninguno se ve igual.','For hotels with a point of view.','Same cuisine. Different voices.','Why no two of our restaurants look alike.'],
+SUCCESS:['How Taco Naco became a KC favorite.','Opening location two.','One year in, with ___.','Client spotlight: ___.','Not followers. People sitting down on Sunday mornings.'],
+VOICE:['Before we shoot anything, we sit with you.','Your place already has a voice. We make it impossible to miss.','One city. Three restaurants. Three voices.','From moodboard to menu shoot.','Who you are, said beautifully.'],
+TOUCH:['Every touchpoint, one brand.','How do you want to be seen?','The menu is content too.','From the plate to the playlist.','Your brand, everywhere it matters.'],
+SYSTEM:['One team. One platform. Every channel.','Everything we run for you, in one place.','Six tools and five vendors, or one team.','The team you call when you need it yesterday.','Creative first. Systems behind it.'],
+NEXT:['Good restaurants get busy. Great brands get chosen.','For the places becoming institutions.','What’s your next chapter?','From one location to a brand people travel for.','Built for where you’re going.'],
+CULTURE:['I’m an immigrant. Restaurants were the first places that felt like home.','Two years ago I left my 9-to-5 with a camera.','The best restaurants don’t sell food. They sell a feeling.','Hospitality is the next big thing.','Built for the people who feed people.']};
+const P={
+ATTENTION:["Hard to miss. Harder to forget.\n\nAtrium is the creative agency for hospitality. Film, photography, identity and every channel, from one team.",['Hard to miss. Harder to forget.','See the work']],
+WORK:["Hospitality is all we do. It shows.\n\nFilms, photography and content for restaurants, hotels and food brands that want to be seen at their best.",['See the work','Shot by Atrium']],
+GUESTS:["Nobody picks from 100 restaurants. They pick from three.\n\nWe help places get remembered, get chosen and get guests coming back. That’s how a restaurant becomes a habit.",['Remembered. Chosen. Back again.','Let’s talk']],
+CATEGORY:["Taco Naco, T’ÄHÄ and Don Chuy’s are all Mexican kitchens in Kansas City. None of them look the same.\n\nWe start with who you are, so your place looks like no one else’s.",['Same cuisine, your own voice','See the work']],
+SUCCESS:["Taco Naco. T’ÄHÄ. Don Chuy’s. Hotel Kansas City.\n\nPlaces Kansas City talks about, and the team behind how they’re seen. Your story could be next.",['Client stories','Let’s talk']],
+VOICE:["Before we shoot anything, we sit with you.\n\nWho you are, who your guests are, what they should feel. Then we give your place a voice on every channel.",['A voice of your own','Let’s talk']],
+TOUCH:["From the plate to the playlist, every touchpoint tells guests who you are.\n\nWe make your brand feel like one thing everywhere it shows up.",['Every touchpoint, one brand','How do you want to be seen?']],
+SYSTEM:["One creative team. One platform. Every channel.\n\nContent, social, email, reviews and ads, run by Atrium and kept in one place for you.",['One team, one platform','Creative first, systems behind it']],
+NEXT:["Good restaurants get busy. Great brands get chosen.\n\nFor operators building something bigger: the next location, the hotel, the place people travel for.",['Built for where you’re going','Let’s talk']],
+CULTURE:["I’m Carlos. I started Atrium for the people who feed people.\n\nHospitality is a feeling. Our job is to make people feel it before they ever walk in.",['Hospitality is all we do','Meet the team']]};
+let fa='All',fs='All',fe='All',ff='All',sel=0;
+const ic=(f,c)=>{const ph=`<rect x="1" y="1" width="50" height="90" rx="7" fill="var(--soft)" stroke="var(--line)"/>`,k=`var(--${c})`;
+const head=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${k}"/><path d="M${x-r*1.9} ${y+r*3.4}q${r*1.9}-${r*2.6} ${r*3.8} 0z" fill="${k}"/>`,ln=(y,w)=>`<rect x="8" y="${y}" width="${w}" height="4" rx="2" fill="${k}" opacity=".7"/>`;
+const d={yap:head(26,42,8)+ln(74,36),duo:head(17,44,6)+head(35,44,6)+ln(74,36),
+bts:`<rect x="12" y="34" width="28" height="18" rx="3" fill="${k}"/><circle cx="26" cy="43" r="5" fill="var(--soft)"/><rect x="20" y="30" width="10" height="5" fill="${k}"/>`+ln(70,30),
+cine:`<rect x="1" y="1" width="50" height="14" fill="#042f34"/><rect x="1" y="77" width="50" height="14" fill="#042f34"/><path d="M4 66 18 44 28 56 36 46 48 66z" fill="${k}"/><circle cx="38" cy="30" r="5" fill="${k}" opacity=".6"/>`,
+reel:[0,1,2,3,4].map(i=>`<rect x="9" y="${8+i*16}" width="34" height="12" rx="2" fill="${k}" opacity="${.3+i*.15}"/>`).join(''),
+sa:`<circle cx="26" cy="40" r="16" fill="none" stroke="${k}" stroke-width="3"/><circle cx="26" cy="40" r="9" fill="${k}"/>`+ln(70,30),
+ev:`<rect x="6" y="10" width="40" height="30" rx="3" fill="${k}" opacity=".25"/><path d="M26 44v8m-4-4 4 4 4-4" stroke="${k}" stroke-width="2" fill="none"/><rect x="6" y="56" width="40" height="28" rx="3" fill="${k}"/>`,
+cs:`<rect x="6" y="10" width="40" height="40" rx="3" fill="${k}" opacity=".5"/>`+head(26,60,5)+ln(80,30),
+te:head(26,46,8)+`<text x="10" y="26" font-size="22" font-family="Georgia" fill="${k}">“</text>`+ln(76,30),
+tp:[[6,8],[28,8],[6,34],[28,34],[6,60],[28,60]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="18" height="22" rx="3" fill="${k}" opacity="${.35+i*.1}"/>`).join(''),
+call:`<rect x="6" y="10" width="40" height="7" rx="2" fill="${k}"/><rect x="6" y="22" width="32" height="5" rx="2" fill="${k}" opacity=".7"/><rect x="6" y="31" width="36" height="5" rx="2" fill="${k}" opacity=".7"/><rect x="6" y="40" width="28" height="5" rx="2" fill="${k}" opacity=".7"/><rect x="6" y="52" width="40" height="30" rx="3" fill="${k}" opacity=".3"/>`,
+br:`<circle cx="14" cy="72" r="5" fill="${k}"/><rect x="8" y="10" width="36" height="40" rx="3" fill="none" stroke="${k}" stroke-width="2"/><path d="M14 40 22 30 30 36 38 20" stroke="${k}" stroke-width="2.5" fill="none"/>`,
+ser:`<rect x="8" y="30" width="36" height="30" rx="3" fill="${k}"/><path d="M8 30 12 20 44 14 44 22z" fill="${k}" opacity=".6"/>`+ln(72,28),
+inv:`<rect x="7" y="28" width="38" height="28" rx="3" fill="${k}" opacity=".35"/><path d="M7 30 26 46 45 30" stroke="${k}" stroke-width="2.5" fill="none"/>`+ln(68,24),
+tri:[0,1,2].map(i=>`<rect x="${5+i*14.5}" y="8" width="13" height="64" rx="2" fill="${k}" opacity="${.35+i*.3}"/>`).join('')+ln(78,34),
+sc:`<rect x="5" y="10" width="42" height="70" rx="3" fill="none" stroke="${k}" stroke-width="2"/><rect x="9" y="15" width="34" height="6" rx="2" fill="${k}"/><rect x="9" y="25" width="15" height="20" rx="2" fill="${k}" opacity=".5"/><rect x="28" y="25" width="15" height="20" rx="2" fill="${k}" opacity=".7"/><rect x="9" y="49" width="34" height="26" rx="2" fill="${k}" opacity=".3"/>`,
+sys:[0,1,2,3].map(i=>`<circle cx="${14+(i%2)*24}" cy="${24+Math.floor(i/2)*36}" r="9" fill="${k}" opacity="${.4+i*.2}"/>`).join('')+`<path d="M14 24h24M14 60h24M14 24v36M38 24v36" stroke="${k}" stroke-width="1.5"/>`,
+car:`<rect x="12" y="16" width="32" height="44" rx="3" fill="${k}" opacity=".3"/><rect x="8" y="20" width="32" height="44" rx="3" fill="${k}"/>`+ln(74,20),
+ms:`<path d="M10 70 L22 50 L30 58 L42 30" stroke="${k}" stroke-width="3" fill="none"/><circle cx="42" cy="30" r="6" fill="${k}"/><path d="M38 14h8v10h-8z" fill="${k}" opacity=".6"/>`+ln(80,30),
+sp:head(26,34,7)+`<rect x="6" y="58" width="40" height="14" rx="3" fill="${k}" opacity=".5"/><text x="26" y="68" text-anchor="middle" font-size="8" font-weight="700" fill="var(--soft)">EP 01</text>`+ln(80,24),
+st:`<rect x="1" y="1" width="50" height="60" rx="7" fill="${k}" opacity=".5"/><text x="8" y="76" font-size="11" font-family="Georgia" font-style="italic" fill="${k}">Aa</text>`+ln(82,30)};
+return `<svg viewBox="0 0 52 92" aria-hidden="true">${ph}${d[f]||''}</svg>`};
+const chips=(id,label,vals,cur,lab)=>{$(id).innerHTML=`<b>${label}</b>`+['All',...vals].map(v=>`<button type="button" class="chip" aria-pressed="${v===cur}" data-v="${v}" ${A[v]?`style="--c:var(--${v})"`:''}>${A[v]?'<span class="dot"></span>':''}${v==='All'?'All':lab?lab(v):v}</button>`).join('')};
+const list=()=>C.map((c,i)=>[c,i]).filter(([c])=>(fa==='All'||c[0]===fa)&&(fs==='All'||c[2]===fs)&&(fe==='All'||c[3]===fe)&&(ff==='All'||c[1]===ff));
+const render=()=>{
+chips('fa','Angle',Object.keys(A),fa,v=>A[v][0]);chips('fs','Stage',['Cold','Warm','Hot'],fs);chips('fe','Effort',['L','M','H'],fe,v=>({L:'Low',M:'Medium',H:'High'})[v]);chips('ff','Format',Object.keys(FM),ff,v=>FM[v]);
+const r=list();if(r.length&&!r.some(([,i])=>i===sel))sel=r[0][1];
+$('cnt').textContent=`${r.length} of ${C.length} concepts`;
+$('cards').innerHTML=r.length?r.map(([c,i])=>`<button type="button" class="cc${i===sel?' on':''}" style="--c:var(--${c[0]})" data-i="${i}">${ic(c[1],c[0])}<span><span class="t">${A[c[0]][0]}</span><span class="h">${c[4]}</span><span class="tags"><span class="tg ${c[2]}">${c[2]}</span><span class="tg">${FM[c[1]]}</span><span class="tg">Effort ${c[3]}</span></span></span></button>`).join(''):'<p>No concepts match. Clear a filter.</p>';
+const c=C[sel];$('det').style.setProperty('--c',`var(--${c[0]})`);
+$('det').innerHTML=`<div class="dtop">${ic(c[1],c[0])}<div><span class="tg ${c[2]}">${c[2]} · Effort ${c[3]}</span><h3>${FM[c[1]]}</h3><div style="font-size:13px;font-weight:700;color:var(--c)">${A[c[0]][0]}</div></div></div><p class="hook">${c[4]}</p><p><b>On screen:</b> ${c[5]}</p><b>Beats</b><ol>${c[6].map(x=>`<li>${x}</li>`).join('')}</ol><p class="note"><b>What they should believe:</b> ${A[c[0]][1]}</p><p class="note"><b>Other openers:</b> ${H[c[0]].filter(h=>h!==c[4]).slice(0,2).join(' / ')}</p><button type="button" class="btn" id="dcopy">Copy brief</button>`};
+document.addEventListener('click',e=>{const ch=e.target.closest('.chip');if(ch&&ch.parentElement&&ch.parentElement.classList.contains('frow')){const v=ch.dataset.v,p=ch.parentElement.id;if(p==='fa')fa=v;if(p==='fs')fs=v;if(p==='fe')fe=v;if(p==='ff')ff=v;render();return}
+const cc=e.target.closest('.cc');if(cc){sel=+cc.dataset.i;render();if(innerWidth<1000)$('det').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+if(e.target.closest('.cat')){fa='CATEGORY';fs=fe=ff='All';render();$('concepts').scrollIntoView();return}
+const an=e.target.closest('.ang');if(an){fa=an.dataset.a;fs=fe=ff='All';render();$('concepts').scrollIntoView();return}
+if(e.target.id==='dcopy'){const c=C[sel];copy(`${A[c[0]][0]} · ${FM[c[1]]} · ${c[2]} · Effort ${c[3]}\nOPENER: ${c[4]}\nON SCREEN: ${c[5]}\nBEATS:\n${c[6].map((b,i)=>`${i+1}. ${b}`).join('\n')}`,e.target);return}
+if(e.target.dataset.cp!==undefined)copy(e.target.dataset.cp,e.target)});
+$('angs').innerHTML=Object.keys(A).map((k,i)=>`<button type="button" class="ang${i===0?' lead1':''}" style="--c:var(--${k})" data-a="${k}"><span class="code">${i===0?'LEAD ANGLE':'ANGLE '+(i+1)}</span><h3>${A[k][0]}</h3><span class="bel">“${A[k][1]}”</span><span class="n">${C.filter(c=>c[0]===k).length} concepts →</span></button>`).join('');
+render();
+$('dots').innerHTML=Array.from({length:100},(_,i)=>`<i class="${[23,58,81].includes(i)?'on':''}"></i>`).join('');
+$('jgo').addEventListener('click',()=>{fa='GUESTS';fs=fe=ff='All';render();$('concepts').scrollIntoView()});
+$('drs').innerHTML=[['Door 1','Get featured in Sauced','We’re filming the places KC can’t stop talking about. Is yours next?','The owner nominates their own place. A feature starts the relationship before any sales talk.','Only owners and GMs apply'],['Door 2','The Season','Atrium is taking on five new places this season.','An application, not a contact form. The limit is real: it’s the team’s capacity.','Flips who is choosing whom'],['Door 3','The First Look','Send us your place. Carlos will send back how he’d shoot it.','A 90-second personal video. Not a free trial: it’s our pitch, in creative-director form. Cap it weekly.','They show you the place before you call'],['Door 4','The Owners’ Table','Twelve seats, one night, at a client’s restaurant.','An invite-only dinner for owners. Film it, and the film becomes the next ad.','A room of exactly the right people'],['Door 5','The Sauced 25','Nominations are open.','A yearly list of the places the city talks about. Owners share it; every nominee is a warm lead. Never sell a spot on it.','The city does the outreach']].map(d=>`<div class="door"><b>${d[0]}</b><strong>${d[1]}</strong><q>${d[2]}</q><span>${d[3]}</span><em>${d[4]}</em></div>`).join('');
+$('srs').innerHTML=[['Who shot that?','Client films with no pitch and a film credit at the end. Run to the whole city.','Fame + signature'],['Love Letters','Once a month, a film for a place we admire that isn’t a client, gifted with their OK. They post it; every owner sees it.','Fame, and a door opener'],['The Signature','We design one unforgettable moment with a chef and document it from sketch to phones out.','The attention game, proven'],['Regulars','Portraits of the people who come every week, and why.','How guests come back'],['The First Three Seconds','What a guest sees before deciding: sidewalk, search, feed.','How guests choose'],['Cover Story','Sauced covers with the owner on them.','Client success'],['Opening Night','A docu-series on launches, empty room to first service.','The next level'],['The Walk-In','One take in the guest’s shoes, sidewalk to last bite.','Every touchpoint']].map(x=>`<div class="ser"><b>${x[0]}</b><span>${x[1]}</span><em>${x[2]}</em></div>`).join('');
+$('fnd').innerHTML=[['The dream list','List the 300 places you most want. Upload owner emails and phones as a custom audience so the work follows just them. Small lists can struggle to deliver; aim for a few hundred matches.'],['Name the neighborhood','Crossroads, Westport, Montrose, The Heights. A street an owner knows in line one stops them cold.'],['Go where owners go','Tight-radius ads around restaurant supply stores, food shows and restaurant-association events.'],['Let the city do it','Fame films run broad to diners. Also check whether Meta still offers “Food & restaurant Page admins” targeting in your account.']].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('');
+const KN=[['The city has a shortlist. Get on it.','Show up where they scroll, search and ask friends','ATTENTION'],
+['Unmissable is a decision.','A visual identity so distinct the logo is optional','VOICE'],
+['If it wasn’t filmed, it didn’t happen.','The dish, the room, the night, made to be shared','WORK'],
+['Found in one search.','Google, Maps and reviews that look as good as the room','TOUCH'],
+['Taste travels. We give it a route.','Every channel, every week, never dark','ATTENTION']];
+const RM=[['Memory is built. Not hoped for.','Repetition by design, until you’re the default','GUESTS'],
+['Top of mind is a weekly job.','A presence that doesn’t take a month off','ATTENTION'],
+['The answer to “where should we go?”','The name that comes up first in the group chat','GUESTS'],
+['Brand is what’s left after the meal.','The feeling people carry out the door','TOUCH'],
+['The places people miss on a Tuesday.','Guests who think about you between visits','SUCCESS']];
+const lnHTML=a=>a.map(x=>`<button type="button" class="pl" data-ang="${x[2]}"><b>${x[0]}</b><span>${x[1]}</span><small>${A[x[2]][0]} →</small></button>`).join('');
+$('lk').innerHTML=lnHTML(KN);$('lr').innerHTML=lnHTML(RM);
+document.querySelectorAll('.pl').forEach(b=>b.addEventListener('click',()=>{fa=b.dataset.ang;fs=fe=ff='All';render();$('concepts').scrollIntoView()}));
+const FL=[
+{n:'Ten Times',len:'30s',fmt:'Cinematic film',st:'Cold',ang:'GUESTS',idea:'Nobody picks a restaurant the first time they see it. They pick it the tenth. We show all ten.',
+fr:[['0–2s','DAY 1','A phone on a bus. Taco Naco reel plays for half a second, thumb scrolls past.','One soft piano note. Super, top left: DAY 1',0],
+['3–6s','DAY 3','A friend’s story at a bar: same plate, different angle.','Second note. DAY 3',3],
+['7–10s','DAY 5','Google search for “tacos near me.” Their photos fill the result.','Third note. DAY 5',4],
+['11–15s','DAY 6–9','Fast cuts: a group chat link, a TikTok duet, a reply, a saved post.','Notes speed up into a chord',2],
+['16–24s','DAY 10','Same guest walks through the door. Host smiles. Plate lands.','Chord resolves. Room sound comes up',1],
+['25–30s','ATRIUM','Black.','Super: Nobody decides on the first look. / ATRIUM. Hard to miss. Harder to forget.',6]],
+why:['Shows the mechanism of memory without a single stat','Every frame is real client work','The day counter keeps people watching to the end']},
+{n:'Who shot that?',len:'20s',fmt:'Showreel',st:'Cold',ang:'WORK',idea:'No voiceover, no pitch. Twenty seconds of the best work we made this year, then the only question that matters.',
+fr:[['0–16s','THE WORK','Rapid, music-led montage: pours, fire, faces, rooms at golden hour. 24 cuts.','Licensed track, hard on the beat. No text.',0],
+['16–18s','who shot this??','Screen recording: a real comment typing under one of the clips (with permission).','Keyboard taps over the music tail',3],
+['18–20s','We did.','Cut to black.','Super: We did. / ATRIUM',6]],
+why:['Owners judge agencies by the work in the first three seconds','The comment does the bragging so we don’t have to','Cheap to refresh every quarter']},
+{n:'Nothing Alike',len:'30s',fmt:'Side-by-side trio',st:'Cold',ang:'CATEGORY',idea:'Three Mexican kitchens in one city. Three completely different brands. Proof that we don’t have a house style. You do.',
+fr:[['0–3s','Same cuisine.','Three vertical panels side by side: Taco Naco, T’ÄHÄ, Don Chuy’s doors.','Three different songs playing at once, muffled',2],
+['4–8s','Same city.','Each panel: its own kitchen, its own light, its own color.','Panels swap sound in turn',1],
+['9–22s','Nothing alike.','Each panel takes the full screen for 4 seconds in its own music and type.','Full song per client',5],
+['23–30s','We don’t have a style. You do.','Back to three panels, then black.','Super, then ATRIUM end card',6]],
+why:['Kills the fear that every client looks the same','Speaks straight to a category of owner','Easy to remake for pizza, coffee, hotels']},
+{n:'The Shortlist',len:'25s',fmt:'Screen + film',st:'Cold',ang:'GUESTS',idea:'Friday, 7:42pm. A group chat asks where to go. Three names come back. That shortlist is the whole game.',
+fr:[['0–4s','FRI 7:42 PM','Group chat on screen: “where are we going tonight”','Phone buzz',3],
+['5–10s','3 names','Three replies land, each a restaurant name. One gets four thumbs-up.','Message pops',0],
+['11–20s','The winner','Cut into that room on a Friday: full tables, a toast, the plate everyone ordered.','Room sound, glasses, music',1],
+['21–25s','Be one of three.','Black.','Super: The city makes a shortlist every Friday. Be one of three. / ATRIUM',6]],
+why:['Every owner recognises the group chat','Positions presence as winning the decision, not winning a discount','Shortlist is a phrase they’ll repeat']},
+{n:'The Signature',len:'40s',fmt:'Making-of',st:'Cold',ang:'ATTENTION',idea:'Nobody posts a menu. They post a moment. We design the moment with the chef, then watch the city film it.',
+fr:[['0–6s','Sketch','Carlos and a chef over a notebook. A rough drawing of a flame over a plate.','Pen scratch, kitchen hum',2],
+['7–15s','Test','Three failed takes. Fourth one lands.','Laughs, one “that’s it”',5],
+['16–28s','Opening night','First table sees it. Every phone goes up.','Room erupts, music in',1],
+['29–36s','Everywhere','Split screen: six guest posts of the same moment.','Notification sounds layered',4],
+['37–40s','ATRIUM','Black.','Super: Nobody posts a menu. They post a moment. / ATRIUM',6]],
+why:['Shows we think, not just shoot','The guest posts are the result, no numbers needed','Gives owners an idea they want for themselves']},
+{n:'Home',len:'45s',fmt:'Founder film',st:'Cold',ang:'CULTURE',idea:'Carlos, unscripted-feeling, on why restaurants were the first places that felt like home. The agency’s reason to exist in one breath.',
+fr:[['0–8s','VO','Carlos walking the West Bottoms at dusk. No face yet.','VO: “When I got here, I didn’t know anyone. The first places that knew my name were restaurants.”',0],
+['9–20s','The rooms','Client rooms coming to life before service: chairs down, candles lit.','VO: “That feeling, being known somewhere, that’s what these places sell. Most of the city just never finds out.”',2],
+['21–36s','The work','Carlos on set, directing, laughing with an owner.','VO: “So that’s the job. Make the city see them the way their regulars do.”',1],
+['37–45s','Carlos','Carlos to camera, one line.','“I’m Carlos. This is Atrium.” / end card',6]],
+why:['Owners hire people, not agencies','The immigrant story is specific and true, not a slogan','Record a Spanish cut the same day']},
+{n:'The Callout',len:'15s',fmt:'Owner callout',st:'Cold',ang:'ATTENTION',idea:'The format that already worked for us, rebuilt to hit harder: name them, name the city, three wants, out.',
+fr:[['0–2s','HOUSTON RESTAURANT OWNERS.','Huge type slams on a hero plate.','Kick drum',1],
+['3–5s','More buzz.','Cut: packed room.','Kick',2],
+['6–8s','A name people repeat.','Cut: guests filming a dish.','Kick',4],
+['9–11s','A brand you’d frame.','Cut: the identity on menu, sign, cup.','Kick',3],
+['12–15s','We’re Atrium.','Black.','ATRIUM. Hard to miss. Harder to forget.',6]],
+why:['Proven structure, sharper words','Swap city and category in minutes','Works sound-off']},
+{n:'Static set',len:'4 statics',fmt:'Editorial static',st:'Warm',ang:'WORK',idea:'Four single-image ads for retargeting. One photograph, one sentence, no decoration.',
+fr:[['Static 1','We did.','Best hero shot of the year, full bleed.','Line bottom-left, small ATRIUM',0],
+['Static 2','Nothing alike.','Three client hero shots stacked.','Line top, end card bottom',2],
+['Static 3','Be one of three.','A Friday table, overhead.','Line center',3],
+['Static 4','Nobody posts a menu.','Guest phones up over one dish.','Line bottom, “They post a moment.”',1]],
+why:['Cheap headline tests','Each matches a flagship film, so retargeting feels like a sequel','Swap the photo, keep the line']}];
+let fi=0;
+const flag=()=>{$('ftabs').innerHTML=FL.map((f,i)=>`<button type="button" class="chip" aria-pressed="${i===fi}" data-fi="${i}" style="--c:var(--${f.ang})"><span class="dot"></span>${f.n}</button>`).join('');
+const f=FL[fi];const GG=['linear-gradient(160deg,#042f34,#0b6f80)', 'linear-gradient(160deg,#b07f00,#ffc933)', 'linear-gradient(160deg,#5b3a29,#d9532f)', 'linear-gradient(160deg,#16232b,#2864c7)', 'linear-gradient(160deg,#0f8a6a,#b5f2db)', 'linear-gradient(160deg,#2a1512,#7c4fd1)', 'linear-gradient(160deg,#0b1f22,#0b1f22)'];
+$('fpane').innerHTML=`<div class="fhead"><h3>${f.n}</h3><div class="meta"><span class="tg">${f.len}</span><span class="tg">${f.fmt}</span><span class="tg ${f.st}">${f.st}</span><span class="tg">${A[f.ang][0]}</span></div></div><p class="idea">${f.idea}</p><div class="board">${f.fr.map(x=>`<div class="fr"><div class="shot" style="--g:${GG[x[4]]}"><span class="t">${x[0]}</span><b>${x[1]}</b></div><p>${x[2]}</p><small>${x[3]}</small></div>`).join('')}</div><div class="why2">${f.why.map((w,i)=>`<div><b>${['Why it works','Why it works','Why it works'][i]}</b>${w}</div>`).join('')}</div><button type="button" class="btn" id="fcopy" style="margin-top:14px">Copy script</button>`};
+$('ftabs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fi=+b.dataset.fi;flag()});
+$('fpane').addEventListener('click',e=>{if(e.target.id!=='fcopy')return;const f=FL[fi];copy(`${f.n.toUpperCase()} · ${f.len} · ${f.fmt}\nIDEA: ${f.idea}\n\n`+f.fr.map(x=>`${x[0]} | ${x[1]}\nPICTURE: ${x[2]}\nSOUND/SUPER: ${x[3]}`).join('\n\n'),e.target)});
+flag();
+const CW=['Restaurant owner','Mexican restaurant owner','Bar owner','Coffee shop owner','Hotel GM','Restaurant group owner'],CC=['Houston','Kansas City','Dallas','Austin','San Antonio'],CD=['generate buzz','become the place people talk about','stand out from every spot on the block','have a brand you’re proud of','be the first name people think of','be remembered after one visit','launch your next concept right','open your next location packed'],CE=['We’re Atrium.','Let’s talk.','Hard to miss. Harder to forget.'];
+const so=(id,a)=>{$(id).innerHTML=a.map(x=>`<option>${x}</option>`).join('')};so('cw',CW);so('cc',CC);so('ce',CE);
+$('cd').innerHTML=CD.map((d,i)=>`<label><input type="checkbox" value="${d}" ${[0,1,4].includes(i)?'checked':''}>${d}</label>`).join('');
+const cl=()=>{const ch=[...$('cd').querySelectorAll('input:checked')].map(x=>x.value);const parts=ch.length>2?ch.slice(0,-1).join(', ')+' and '+ch[ch.length-1]:ch.join(' and ');const line=`${$('cc').value} ${$('cw').value.toLowerCase()}: want to ${parts||'…'}? ${$('ce').value}`;$('cout').textContent=line;$('ptxt').innerHTML=`${esc($('cc').value)} ${esc($('cw').value.toLowerCase())}:`+ch.map(d=>`<span>${esc(d)}</span>`).join('');return line};
+$('cd').addEventListener('change',e=>{const c=$('cd').querySelectorAll('input:checked');if(c.length>3)e.target.checked=false;cl()});['cw','cc','ce'].forEach(i=>$(i).addEventListener('change',cl));cl();
+$('ccopy').addEventListener('click',e=>copy(cl(),e.target));
+const CT=[['Mexican','Three Mexican kitchens, three completely different brands.',[['Taco Naco','#e2553b','#fff'],['T’ÄHÄ','#2a1a12','#f6c76a'],['Don Chuy’s','#0f8a6a','#fff']],'English + Spanish cuts'],['Hotels','Hotels with a point of view, filmed like it.',[['Hotel Kansas City','#042f34','#b5f2db'],['Lobby','#c9b28a','#1b1410'],['Rooms','#3d4a5c','#e4eef0']],'Films and photography'],['Neighborhood favorites','Pizza, brunch, Mediterranean: each sounds like itself.',[['Old Shawnee Pizza','#b5442e','#fff'],['Chick-in-Waffle','#ffc933','#2a1a12'],['Jerusalem Cafe','#2864c7','#fff']],'Trio and carousel'],['Coffee','Coffee shops that feel like somewhere.',[['Grand Coffee','#5b3a29','#f4e6d4'],['Morning','#e8d8c0','#3a2616'],['Regulars','#7c4fd1','#fff']],'Montage and statics'],['Food brands & markets','Fresh product, a brand to match.',[['Farm Fresh Market','#3f7d1f','#fff'],['Produce','#b5f2db','#042f34'],['Aisles','#e4eef0','#0b1f22']],'Case film']];
+$('cats').innerHTML=CT.map(c=>`<button type="button" class="cat" data-cat="1"><span class="n">${c[0].toUpperCase()}</span><h3>${c[1]}</h3><div class="frames">${c[2].map(f=>`<div style="background:${f[1]};color:${f[2]}">${f[0]}</div>`).join('')}</div><span class="ln">${c[3]}</span><span class="n">See category concepts →</span></button>`).join('');
+$('hb').innerHTML=Object.keys(H).map(k=>`<div class="hb" style="--c:var(--${k})"><h4>${A[k][0]}</h4><ul>${H[k].map(h=>`<li><span>${h}</span><button type="button" class="mini" data-cp="${esc(h)}">Copy</button></li>`).join('')}</ul></div>`).join('');
+const FS=[['1 · Reach','Be seen by the city','#ffc933','#042f34',['ATTENTION','WORK','CULTURE'],'Broad metro + dream list','Flagship films, showreel, Sauced, founder','None. Just watch.','Cost per 1,000 people reached and 3-second hook rate (aim 25%+)','100%'],
+['2 · Engage','Be recognised','#b5f2db','#042f34',['GUESTS','CATEGORY','VOICE'],'50%+ video viewers, engagers','Category trios, shortlist, how guests think, statics','Follow, save, visit profile','Hold rate and profile visits','82%'],
+['3 · Raise a hand','Open a door','#d9e6ff','#042f34',['SUCCESS','NEXT','TOUCH'],'Engagers, site and Sauced visitors','Client stories, owner callout, door invitations','Sauced feature, First Look, The Season','Cost per qualified lead (owner or GM, fits)','64%'],
+['4 · Conversation','Meet Atrium','#0b6f80','#e4eef0',['CULTURE','SYSTEM'],'Hand-raisers who haven’t booked','Founder film, one team one platform, the Owners’ Table','Book a creative session','Leads that book a call','46%'],
+['5 · Client','Make them famous','#042f34','#b5f2db',['WORK'],'New clients','Their first film becomes the next Reach ad','A permission to feature them','Clients whose work becomes an ad','30%']];
+$('fun').innerHTML=FS.map(f=>`<div class="fs" style="grid-template-columns:minmax(0,1fr)"><div class="fbar" style="--c:${f[2]};--fc:${f[3]};width:${f[9]};margin:0 auto"><b>${f[0]}</b><strong>${f[1]}</strong></div><div class="fdet"><div><b>Who</b>${f[5]}</div><div><b>Ads</b>${f[6]}<div class="angs">${f[4].map(a=>`<span style="--c2:var(--${a})">${A[a][0]}</span>`).join('')}</div></div><div><b>The ask</b>${f[7]}</div><div><b>Team watches</b>${f[8]}</div></div></div>`).join('');
+$('split').innerHTML=[['Reach',45],['Engage',20],['Raise a hand',25],['Conversation',10]].map(x=>`<div><span>${x[0]}</span><i style="width:${x[1]*2}%"></i><em>${x[1]}%</em></div>`).join('');
+const mult=()=>{const v=[1,2,3,4].map(i=>+$('m'+i).value);v.forEach((x,i)=>$('o'+(i+1)).textContent=x);const t=v[0]*v[1]*v[2]*v[3];$('tot').textContent=t;$('eq').textContent=`${v[0]} concepts × ${v[1]} openers × ${v[2]} texts × ${v[3]} placement${v[3]>1?'s':''} = distinct ads`;$('blk').innerHTML='<i></i>'.repeat(Math.min(t,300))};
+[1,2,3,4].forEach(i=>$('m'+i).addEventListener('input',mult));mult();
+$('cpy').innerHTML=Object.keys(P).map(k=>`<div class="cp" style="--c:var(--${k})"><div style="font-size:13px;font-weight:700;color:var(--c)">${A[k][0]}</div><blockquote>${P[k][0]}</blockquote><p class="hl">Headlines: ${P[k][1].join(' / ')}</p><button type="button" class="btn" data-cp="${esc(P[k][0])}">Copy text</button></div>`).join('');
+$('fq').innerHTML=[['Name of your place','Typed answer'],['Instagram handle','Typed answer'],['Your role','Owner / GM / Brand or marketing lead / Other'],['Type of place','Restaurant / Bar / Hotel / Food brand'],['Locations','1 / 2–3 / 4–10 / 10+'],['Approximate monthly revenue','Under $60k / $60–100k / $100–300k / $300k+'],['What’s next for your place?','New concept or launch / Get the city talking / A brand refresh / Growing to more locations'],['Name, phone, email','Pre-filled']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+$('rl').innerHTML=[['One shoot, three voices','Carlos gets the raw making-of, Atrium the polished highlight, Sauced the full feature. Every client shoot feeds the wall.'],['Weekly batch','1 yap batch (4–6 solo + 1–2 with company), 1 client shoot, 2 Sauced visits. Editors cut ads Thu–Fri.'],['Ads come from winners','Promote the top organic posts by saves and shares first, then build new concepts around them.'],['Pause fast, judge by angle','Any creative under 0.5% CTR after 3 days pauses. Compare angles on cost per qualified lead.'],['Name it to read it','ANGLE_FORMAT_OPENER_v, e.g. ATTENTION_CINE_O2_v1, so results group by angle.'],['Test in order','Weeks 1–2 angle, 3–4 format, 5–6 opener, 7–8 CTA (See the work vs. Let’s talk).']].map(r=>`<div class="rule"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('');
+function copy(t,b){const o=b.textContent,done=ok=>{b.textContent=ok?'Copied':'Select to copy';setTimeout(()=>b.textContent=o,1500)};try{navigator.clipboard.writeText(t).then(()=>done(true),()=>done(false))}catch(e){done(false)}}
+}
+</script>
+</body>
+</html>
